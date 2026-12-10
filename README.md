@@ -1,4 +1,5 @@
 DR. BROF – Impressum & Datenschutzerklärung
+
 App: Drucker Vital (Printer Vital)
 
 Anbieter: Marcel Neidig – DR. BROF
